@@ -3243,6 +3243,22 @@
       "date": "Tue May 30 21:00:05 2023 +0800"
     },
     {
+      "name": "Oracle XML DB Pre-Authentication Remote Code Execution",
+      "cve": [
+        "CVE-2026-127507"
+      ],
+      "app": "Oracle Database",
+      "path": "oracle/CVE-2026-127507",
+      "dockerfile": {
+        "vulhub/oracle:23.26.3": "base/oracle/23.26.3"
+      },
+      "tags": [
+        "RCE",
+        "Database"
+      ],
+      "date": "Thu Dec 17 02:47:34 2026 +0800"
+    },
+    {
       "name": "ownCloud graphapi Information Disclosure",
       "cve": [
         "CVE-2023-49103"
